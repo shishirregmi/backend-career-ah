@@ -1,0 +1,16 @@
+D:\Projects\JobPortal\src\backend\JobPortal.Data\bin\Debug\net8.0\JobPortal.Data.deps.json
+D:\Projects\JobPortal\src\backend\JobPortal.Data\bin\Debug\net8.0\JobPortal.Data.runtimeconfig.json
+D:\Projects\JobPortal\src\backend\JobPortal.Data\bin\Debug\net8.0\JobPortal.Data.dll
+D:\Projects\JobPortal\src\backend\JobPortal.Data\bin\Debug\net8.0\JobPortal.Data.pdb
+D:\Projects\JobPortal\src\backend\JobPortal.Data\bin\Debug\net8.0\JobPortal.Data.xml
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.csproj.AssemblyReference.cache
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.AssemblyInfoInputs.cache
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.AssemblyInfo.cs
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.csproj.CoreCompileInputs.cache
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.dll
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\refint\JobPortal.Data.dll
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.xml
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.pdb
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\JobPortal.Data.genruntimeconfig.cache
+D:\Projects\JobPortal\src\backend\JobPortal.Data\obj\Debug\net8.0\ref\JobPortal.Data.dll

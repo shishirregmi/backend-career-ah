@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>JobPortal.Api</name>
+    </assembly>
+    <members>
+        <member name="M:JobPortal.Api.Controllers.AuthController.Register(JobPortal.Api.DTOs.Auth.RegisterRequest)">
+            <summary>
+            Registers a user with email/password and stores an email verification token in the database.
+            </summary>
+        </member>
+        <member name="M:JobPortal.Api.Controllers.AuthController.VerifyEmail(JobPortal.Api.DTOs.Auth.VerifyEmailRequest)">
+            <summary>
+            Verifies a user's email using a token persisted in the EmailVerifications table.
+            </summary>
+        </member>
+        <member name="M:JobPortal.Api.Controllers.AuthController.Login(JobPortal.Api.DTOs.Auth.LoginRequest)">
+            <summary>
+            Logs in a user with email/password and returns a JWT token.
+            </summary>
+        </member>
+        <member name="M:JobPortal.Api.Controllers.AuthController.ChangePassword(JobPortal.Api.DTOs.Auth.ChangePasswordRequest)">
+            <summary>
+            Changes current authenticated user's password.
+            </summary>
+        </member>
+        <member name="M:JobPortal.Api.Controllers.AuthController.ExternalLogin(System.String,System.String)">
+            <summary>
+            Starts OAuth login flow for Google or GitHub.
+            </summary>
+        </member>
+        <member name="M:JobPortal.Api.Controllers.AuthController.ExternalLoginCallback(System.String,System.String)">
+            <summary>
+            OAuth callback endpoint. Creates/links local user and issues JWT.
+            </summary>
+        </member>
+        <member name="M:JobPortal.Api.Controllers.AuthController.AdminOnly">
+            <summary>
+            Sample admin-only endpoint to validate RBAC wiring.
+            </summary>
+        </member>
+    </members>
+</doc>

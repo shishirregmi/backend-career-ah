@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "+DUE3jV5eGwv067eW7aCwTsvnRqlpDpjKpq4HSX+hTc=",
+  "Source": "JobPortal.Api",
+  "BasePath": "_content/JobPortal.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
